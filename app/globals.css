@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Editor.js Styles */
+.codex-editor__redactor {
+    padding-bottom: 100px !important;
+}
+
+.ce-block__content,
+.ce-toolbar__content {
+    max-width: 100%;
+}
+
+.ce-toolbar__actions {
+    right: 0;
+}
+
+/* Mejorar el aspecto del editor */
+.codex-editor {
+    font-family: var(--font-sans);
+}
+
+.ce-paragraph {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.ce-header {
+    font-weight: 600;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+.ce-code__textarea {
+    font-family: var(--font-mono);
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
